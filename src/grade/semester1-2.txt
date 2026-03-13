@@ -1,0 +1,32 @@
+#story
+story2222222?
+#choice intellect 5 늦었지만 달려다가서 수업에 참가한다
+#choice coding -1 코딩을 통해 교수님 출석부를 해킹한다
+#choice social +3 동기들한테 연락들 돌려 대리출석을 부탁한다
+#choice mental -7 에라 모르겟다 하고 결석을 선택한다
+#choice end 0 저장 후 종료
+
+#story
+개강총회 신청을 받는다고 한다 플레이어는...?
+#choice intellect 5 내일 있을 수업을 예습한다
+#choice coding -1 엄청난 속도로 개강총회를 신청한다
+#choice social +3 옆에 있는 동기에게 같이 가자고 한다
+#choice mental -7 사실 가고싶지 않기에 카톡 무음으로 바꾼다
+#choice end 0 저장 후 종료
+
+#story
+개강총회에서 만난 선배가 다음날 연락이 왔다
+#choice intellect 5 족보를 받기위해 형식상 답한다.
+#choice coding -1 공모전관련해서 무작정 물어본다.
+#choice social +3 선배와 일상적 연락을 이어나간다.
+#choice mental -7 안읽씹한다.
+#choice end 0 저장 후 종료
+
+
+#story
+중간고사시험이 곧이다 플레이어는?
+#choice intellect 5 복습을 통해 체계적으로 공부를 한다.
+#choice coding -1 실력이 최우선이니 본래 피지컬로 가본다.
+#choice social +3 선배와 일상적 연락을 이어나간다.
+#choice mental -7 수업만듣고 집가서는 유튜브를 본다.
+#choice end 0 저장 후 종료

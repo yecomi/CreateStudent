@@ -1,0 +1,12 @@
+#examINT
+INT시험이 시작되었습니다
+
+#examCOD
+COD시험이 시작되었습니다
+
+#examSOC
+SOC시험이 시작되었습니다.
+
+#examMEN
+MEN시험이 시작되었습니다.
+

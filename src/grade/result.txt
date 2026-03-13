@@ -1,0 +1,13 @@
+#resultINT 999
+
+
+#reesultCOD 333
+
+
+
+#resultSOC
+"3"
+
+
+#reesultMEN
+"ddd"
